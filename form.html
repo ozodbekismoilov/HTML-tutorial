@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Forms</title>
+    </head>
+    <body>
+         <form action="/server.php" method="get">
+            <label for="username">Username</label>
+            <input type="text" name="Username" id="username"> <br><br>
+            <label for="password"> password</label>
+            <input type="password" name="password" id="password"> <br><br>
+            <label for="email">Emailing</label>
+            <input type="email" name="email" id="email"><br><br>
+            <label for="sana">Tug'ulgan sanangiz</label>
+            <input type="date" name="data" id="sana"> <br><br>
+            <label for="student">Talaba</label>
+            <input type="checkbox" name="student" id="student"> <br><br>
+            <hr>
+            <label for="erkak">Erkak</label>
+            <input type="radio" name="gender" value="male">
+            <label for="ayol">Ayol</label>
+            <input type="radio" name="gender" value="female"> <br><br>
+            <label for="password">password</label>
+            <input type="file" name="password" id="password"> <br><br>
+            <hr>
+            <label for="tajriba">Tajribangiz</label>
+            <select name="experience" id="tajriba">
+              <option value="o">Tajribam yo'q</option>
+              <option value="1">1 yildan kam</option>
+              <option value="2">1 yildan ko'proq</option>
+            </select>
+             <br><br>
+             <label for="haqida">Siz haqingizda</label> <br>
+             <textarea name="about" id="haqida" rows="10" cols="30"></textarea> <br><br>
+           <button type="submit">Register</button>
+          </form>
+    </body>
+</html>
